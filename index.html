@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Rafael Alves do Nascimento — Software Engineer</title
+  ><link rel="stylesheet" href="style.css" />
+  <header>
+    <a class="logo" href="#">ra<span>/</span></a>
+    <nav>
+      <a href="#work">Projects</a><a href="#experience">Experience</a
+      ><a href="https://github.com/rafadagalera">GitHub ↗</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div>
+        <small>São Paulo, Brazil &nbsp; / &nbsp; Software engineer</small>
+        <h1>Rafael Alves<br /><em>do Nascimento</em></h1>
+        <p>
+          I build backend systems that move data between services and tools that
+          catch mistakes along the way.
+        </p>
+        <a class="button" href="#work">Explore projects　↓</a
+        ><a href="mailto:dagalera.dev@gmail.com">Email me ↗</a>
+      </div>
+      <svg viewBox="-250 -250 500 500" aria-hidden="true"></svg>
+    </section>
+    <section id="work">
+      <h2>Selected projects <sup>03</sup></h2>
+      <article>
+        <small>01 / Delivery</small>
+        <div>
+          <h3>Hookspool</h3>
+          <p>
+            What happens when a worker crashes after sending a webhook? A
+            persistent queue recovers the job and keeps the same idempotency key
+            on retry.
+          </p>
+          <details>
+            <summary>Inspect recovery</summary>
+            <pre>
+00s   Worker A claims order-42
+60s   Worker B reclaims order-42
+61s   A replies late → ignored
+62s   B receives 204 → done</pre>
+          </details>
+        </div>
+        <a href="https://github.com/rafadagalera/hookspool">Source ↗</a>
+      </article>
+      <article>
+        <small>02 / Data</small>
+        <div>
+          <h3>Rowledger</h3>
+          <p>
+            Two exports can have identical row counts and different orders. This
+            CSV reconciliation tool uses a disk-backed SQLite index to pinpoint
+            each discrepancy.
+          </p>
+          <details>
+            <summary>Compare sample exports</summary>
+            <pre>
+Order     Source    Target
+01        20        21     changed
+02        31        —      missing
+03        —         31     extra</pre>
+          </details>
+        </div>
+        <a href="https://github.com/rafadagalera/rowledger">Source ↗</a>
+      </article>
+      <article>
+        <small>03 / Applied AI</small>
+        <div>
+          <h3>Verdictdiff</h3>
+          <p>
+            A prompt update fixes one answer and breaks another. Compare
+            recorded LLM outputs case by case and block a release when
+            regressions exceed the budget.
+          </p>
+          <details>
+            <summary>See the hidden regression</summary>
+            <pre>
+            Before    After
+Routing     pass      fail
+FAQ         fail      pass
+Overall     50%       50%</pre>
+          </details>
+        </div>
+        <a href="https://github.com/rafadagalera/verdictdiff">Source ↗</a>
+      </article>
+    </section>
+    <section id="experience">
+      <h2>Experience</h2>
+      <article>
+        <small>Professional practice</small>
+        <div>
+          <h3>Backend engineering</h3>
+          <p>I build APIs, connect services and work with data pipelines.</p>
+          <small
+            >Java · Spring Boot · Python · FastAPI · PostgreSQL · Azure</small
+          >
+        </div>
+      </article>
+      <article>
+        <small>Aug 2027 · Expected</small>
+        <div>
+          <h3>Software Engineering</h3>
+          <p>FIAP · São Paulo</p>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <a href="mailto:dagalera.dev@gmail.com">dagalera.dev@gmail.com ↗</a
+    ><a href="https://www.linkedin.com/in/devdagalera/">LinkedIn ↗</a>
+  </footer>
+  <script src="orbit.js"></script>
+</html>
