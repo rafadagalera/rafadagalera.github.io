@@ -19,3 +19,15 @@ for (let i = 0; i < 120; i++) {
   );
   diagram.append(ring);
 }
+const motion = document.querySelector("#motion");
+const preference = matchMedia("(prefers-reduced-motion: reduce)");
+function syncMotion() {
+  motion.hidden = preference.matches;
+}
+syncMotion();
+preference.addEventListener("change", syncMotion);
+motion.addEventListener("click", () => {
+  const paused = diagram.style.animationPlayState === "paused";
+  diagram.style.animationPlayState = paused ? "running" : "paused";
+  motion.textContent = paused ? "Pause animation" : "Resume animation";
+});

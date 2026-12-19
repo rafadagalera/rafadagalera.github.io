@@ -5,8 +5,13 @@
     content="width=device-width,initial-scale=1"
   /><title>Rafael Alves do Nascimento — Software Engineer</title
   ><link rel="stylesheet" href="style.css" />
+  <meta
+    name="description"
+    content="Rafael Alves do Nascimento, software engineer in São Paulo. Backend systems, data pipelines and applied AI. Explore four projects and a live Brazilian inflation dashboard."
+  />
+  <a class="skip" href="#work">Skip to projects</a>
   <header>
-    <a class="logo" href="#">ra<span>/</span></a>
+    <a class="logo" aria-label="ra / Back to top" href="#">ra<span>/</span></a>
     <nav>
       <a href="#work">Projects</a><a href="#experience">Experience</a
       ><a href="https://github.com/rafadagalera">GitHub ↗</a>
@@ -18,31 +23,51 @@
         <small>São Paulo, Brazil &nbsp; / &nbsp; Software engineer</small>
         <h1>Rafael Alves<br /><em>do Nascimento</em></h1>
         <p>
-          I build backend systems that move data between services and tools that
-          catch mistakes along the way.
+          I build data pipelines and backend services.
         </p>
-        <a class="button" href="#work">Explore projects　↓</a
-        ><a href="mailto:dagalera.dev@gmail.com">Email me ↗</a>
+        <a class="button" href="#work">Explore projects</a
+        ><a href="mailto:dagalera.dev@gmail.com">Email me</a>
       </div>
-      <svg viewBox="-250 -250 500 500" aria-hidden="true"></svg>
+      <svg viewBox="-250 -250 500 500" aria-hidden="true"></svg
+      ><button id="motion" hidden>Pause animation</button>
     </section>
     <section id="work">
       <h2>Selected projects <sup>04</sup></h2>
-      <article>
-        <small>01 / Data pipeline</small>
+      <article class="feature">
         <div>
+          <small>01 / Data pipeline</small>
           <h3>Lastro</h3>
           <p>
-            How much purchasing power has a Brazilian real lost? A Java 21 and
-            Spring Boot pipeline validates central bank data before a React
-            dashboard calculates inflation across a chosen period.
+            How much will a monthly contribution buy in 20 years? Lastro replays
+            Brazilian inflation data across 1,000 scenarios to show how
+            purchasing power can change.
           </p>
-          <a href="./lastro/">Explore dashboard (PT-BR) ↗</a>
+          <p>
+            A Spring Boot service checks for missing months and duplicate
+            records before replacing the snapshot used by the dashboard.
+          </p>
+          <small>Java 21 · Spring Boot · React</small>
+          <div class="actions">
+            <a class="button" href="./lastro/" hreflang="pt-BR"
+              >Open dashboard (PT-BR)</a
+            ><a
+              aria-label="Lastro source on GitHub"
+              href="https://github.com/rafadagalera/lastro"
+              >Source ↗</a
+            >
+          </div>
         </div>
-        <a href="https://github.com/rafadagalera/lastro">Source ↗</a>
+        <a class="preview" href="./lastro/#simulador" hreflang="pt-BR"
+          ><img
+            width="1224"
+            height="745"
+            src="lastro-preview.jpg"
+            alt="Lastro dashboard with a Brazilian inflation chart and purchasing power calculator"
+          /><span>Try the financial simulator ↗</span></a
+        >
       </article>
       <article>
-        <small>02 / Delivery</small>
+        <small>02 / Python · HTTP</small>
         <div>
           <h3>Pombo</h3>
           <p>
@@ -59,10 +84,14 @@
 62s   B receives 204 → done</pre>
           </details>
         </div>
-        <a href="https://github.com/rafadagalera/hookspool">Source ↗</a>
+        <a
+          aria-label="Pombo source on GitHub"
+          href="https://github.com/rafadagalera/hookspool"
+          >Source ↗</a
+        >
       </article>
       <article>
-        <small>03 / Data</small>
+        <small>03 / Python · SQLite</small>
         <div>
           <h3>Carbono</h3>
           <p>
@@ -79,10 +108,14 @@ Order     Source    Target
 03        —         31     extra</pre>
           </details>
         </div>
-        <a href="https://github.com/rafadagalera/rowledger">Source ↗</a>
+        <a
+          aria-label="Carbono source on GitHub"
+          href="https://github.com/rafadagalera/rowledger"
+          >Source ↗</a
+        >
       </article>
       <article>
-        <small>04 / Applied AI</small>
+        <small>04 / Python · LLMs</small>
         <div>
           <h3>Contraprova</h3>
           <p>
@@ -99,7 +132,11 @@ FAQ         fail      pass
 Overall     50%       50%</pre>
           </details>
         </div>
-        <a href="https://github.com/rafadagalera/verdictdiff">Source ↗</a>
+        <a
+          aria-label="Contraprova source on GitHub"
+          href="https://github.com/rafadagalera/verdictdiff"
+          >Source ↗</a
+        >
       </article>
     </section>
     <section id="experience">
