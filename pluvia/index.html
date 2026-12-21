@@ -117,13 +117,13 @@
   <main>
     <h1>Onde choveu mais?</h1>
     <p>
-      Compare chuva e calor em quatro capitais brasileiras ao longo de 2025. Os
+      Compare chuva e calor em quatro capitais brasileiras de 2020 a 2025. Os
       valores são estimativas para um ponto de cada cidade.
     </p>
     <article>
       <form hidden>
         <label
-          >Pergunte sobre o clima de 2025<input
+          >Pergunte sobre o clima de 2020 a 2025<input
             required
             minlength="4"
             maxlength="240"
@@ -135,6 +135,7 @@
         <p role="alert"></p>
       </form>
       <div class="filters">
+        <label>Ano<select id="year"></select></label>
         <label
           >Indicador<select id="metric">
             <option value="chuva">Chuva acumulada</option>
@@ -169,6 +170,7 @@
     const el = (s) => document.querySelector(s),
       metric = el("#metric"),
       month = el("#month"),
+      year = el("#year"),
       form = el("form"),
       ranking = el("#ranking");
     for (let i = 1; i <= 12; i++)
@@ -181,7 +183,7 @@
     let data;
     function show(r) {
       el("h2").textContent =
-        r.title + " · " + month.selectedOptions[0].text + " de 2025";
+        r.title + " · " + month.selectedOptions[0].text + " · " + r.year;
       ranking.replaceChildren();
       for (const [name, n] of r.ranking) {
         const row = document.createElement("div");
@@ -201,8 +203,17 @@
     }
     try {
       data = await (await fetch("series.json")).json();
-      metric.onchange = month.onchange = () =>
-        show(data[metric.value][month.value]);
+      for (const y of Object.keys(data.years).reverse())
+        year.add(new Option(y, y));
+      el("main>p").append(
+        " Base ERA5 com " +
+          data.records.toLocaleString("pt-BR") +
+          " registros horários.",
+      );
+      year.onchange =
+        metric.onchange =
+        month.onchange =
+          () => show(data.years[year.value][metric.value][month.value]);
       metric.onchange();
       if (location.pathname === "/") {
         form.hidden = false;
@@ -211,7 +222,8 @@
           e.preventDefault();
           const msg = el("[role=alert]");
           msg.textContent = "Consultando…";
-          for (const c of [month, metric, el("button")]) c.disabled = true;
+          for (const c of [year, month, metric, el("button")])
+            c.disabled = true;
           try {
             const res = await fetch("/ask", {
               method: "POST",
@@ -226,16 +238,18 @@
                   : "Revise sua pergunta.";
               return;
             }
+            year.value = r.year;
             month.value = r.month;
-            metric.value = Object.keys(data).find(
-              (k) => data[k][0].title === r.title,
+            metric.value = Object.keys(data.years[r.year]).find(
+              (k) => data.years[r.year][k][0].title === r.title,
             );
             show(r);
             msg.textContent = "";
           } catch {
             msg.textContent = "Serviço indisponível. Use os filtros.";
           } finally {
-            for (const c of [month, metric, el("button")]) c.disabled = false;
+            for (const c of [year, month, metric, el("button")])
+              c.disabled = false;
           }
         };
       }

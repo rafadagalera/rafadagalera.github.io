@@ -42,6 +42,11 @@ for (const width of [360, 1280]) {
     assert.equal(await p.locator("form").isVisible(), false);
     await p.selectOption("#metric", "dias");
     await p.selectOption("#month", "2");
+    assert.equal(await p.locator("#year option").count(), 6);
+    await p.selectOption("#year", "2020");
+    assert.match(await p.locator("h2").innerText(), /2020/);
+    assert.match(await p.locator("main > p").first().innerText(), /210.432/);
+    await p.selectOption("#year", "2025");
     const rows = await p.locator(".line b").allTextContents();
     assert.equal(rows.length, 4);
     assert.ok(rows.every((x) => parseInt(x) <= 28));
