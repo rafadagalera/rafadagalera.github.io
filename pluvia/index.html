@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Plúvia • Clima em quatro capitais</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      background: #f5f6ee;
+      color: #14294b;
+      font: 16px/1.55 system-ui;
+      margin: auto;
+      width: min(91%, 1000px);
+    }
+    header,
+    footer,
+    .filters,
+    .line {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    header {
+      border-bottom: 1px solid #b8c5cd;
+      padding: 20px 0;
+    }
+    strong {
+      font: bold 28px Georgia;
+    }
+    a {
+      color: #164ab1;
+    }
+    h1 {
+      font: normal clamp(40px, 6vw, 74px)/1.07 Georgia;
+      letter-spacing: -0.035em;
+      margin: 32px 0 14px;
+    }
+    p {
+      max-width: 67ch;
+    }
+    article {
+      background: white;
+      padding: clamp(16px, 4vw, 38px);
+      border-radius: 15px;
+      margin: 24px 0;
+    }
+    select,
+    input,
+    button {
+      padding: 12px;
+      font: inherit;
+      border: 1px solid #8796a6;
+      border-radius: 8px;
+      background: white;
+      color: inherit;
+      max-width: 100%;
+    }
+    button {
+      background: #164ab1;
+      color: white;
+      cursor: pointer;
+    }
+    label {
+      display: grid;
+      gap: 6px;
+      font-weight: 600;
+      flex: 1;
+      min-width: min(100%, 235px);
+    }
+    h2 {
+      font: normal 28px Georgia;
+      margin: 32px 0 12px;
+    }
+    .line {
+      margin-top: 20px;
+      font-variant-numeric: tabular-nums;
+    }
+    .track {
+      height: 14px;
+      background: #e9eef6;
+      margin-top: 6px;
+      border-radius: 3px;
+    }
+    .bar {
+      height: 100%;
+      background: #486f9f;
+      border-radius: 3px;
+    }
+    .track:nth-child(2) .bar {
+      background: #164ab1;
+    }
+    footer {
+      font-size: 14px;
+      padding: 20px 0 40px;
+    }
+    input {
+      width: 100%;
+    }
+    form {
+      margin-bottom: 24px;
+    }
+    small {
+      display: block;
+      margin: 12px 0;
+      color: #3d5373;
+    }
+  </style>
+  <header>
+    <strong>Plúvia</strong
+    ><a href="https://github.com/rafadagalera/pluvia">Código no GitHub</a>
+  </header>
+  <main>
+    <h1>Onde choveu mais?</h1>
+    <p>
+      Compare chuva e calor em quatro capitais brasileiras ao longo de 2025. Os
+      valores são estimativas para um ponto de cada cidade.
+    </p>
+    <article>
+      <form hidden>
+        <label
+          >Pergunte sobre o clima de 2025<input
+            required
+            minlength="4"
+            maxlength="240"
+            placeholder="Onde fez mais calor em julho?" /></label
+        ><small
+          >O texto é enviado ao OpenRouter. Não inclua dados pessoais. Confira o
+          indicador e o período interpretados abaixo.</small
+        ><button>Perguntar</button>
+        <p role="alert"></p>
+      </form>
+      <div class="filters">
+        <label
+          >Indicador<select id="metric">
+            <option value="chuva">Chuva acumulada</option>
+            <option value="dias">Dias com pelo menos 1 mm</option>
+            <option value="calor">Maior temperatura</option>
+          </select></label
+        ><label
+          >Período<select id="month">
+            <option value="0">Ano inteiro</option>
+          </select></label
+        >
+      </div>
+      <div aria-live="polite">
+        <h2>Carregando série…</h2>
+        <div id="ranking"></div>
+      </div>
+    </article>
+    <p id="demo">
+      Demonstração com dados históricos. O chat com OpenRouter funciona no
+      servidor local.
+      <a href="https://github.com/rafadagalera/pluvia#local-chat"
+        >Como executar</a
+      >
+    </p>
+    <footer>
+      <a href="https://open-meteo.com/en/docs/historical-weather-api"
+        >Fonte · Open-Meteo Historical Weather API</a
+      ><a href="series.json" download>Baixar dados em JSON</a>
+    </footer>
+  </main>
+  <script type="module">
+    const el = (s) => document.querySelector(s),
+      metric = el("#metric"),
+      month = el("#month"),
+      form = el("form"),
+      ranking = el("#ranking");
+    for (let i = 1; i <= 12; i++)
+      month.add(
+        new Option(
+          new Date(2025, i - 1, 1).toLocaleString("pt-BR", { month: "long" }),
+          i,
+        ),
+      );
+    let data;
+    function show(r) {
+      el("h2").textContent =
+        r.title + " · " + month.selectedOptions[0].text + " de 2025";
+      ranking.replaceChildren();
+      for (const [name, n] of r.ranking) {
+        const row = document.createElement("div");
+        row.className = "line";
+        row.append(name);
+        const value = document.createElement("b");
+        value.textContent = n.toLocaleString("pt-BR") + " " + r.unit;
+        row.append(value);
+        const track = document.createElement("div"),
+          bar = document.createElement("div");
+        track.className = "track";
+        bar.className = "bar";
+        bar.style.width = (100 * n) / (r.ranking[0][1] || 1) + "%";
+        track.append(bar);
+        ranking.append(row, track);
+      }
+    }
+    try {
+      data = await (await fetch("series.json")).json();
+      metric.onchange = month.onchange = () =>
+        show(data[metric.value][month.value]);
+      metric.onchange();
+      if (location.pathname === "/") {
+        form.hidden = false;
+        el("#demo").hidden = true;
+        form.onsubmit = async (e) => {
+          e.preventDefault();
+          const msg = el("[role=alert]");
+          msg.textContent = "Consultando…";
+          for (const c of [month, metric, el("button")]) c.disabled = true;
+          try {
+            const res = await fetch("/ask", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ question: el("input").value }),
+            });
+            const r = await res.json();
+            if (!res.ok) {
+              msg.textContent =
+                typeof r.detail === "string"
+                  ? r.detail
+                  : "Revise sua pergunta.";
+              return;
+            }
+            month.value = r.month;
+            metric.value = Object.keys(data).find(
+              (k) => data[k][0].title === r.title,
+            );
+            show(r);
+            msg.textContent = "";
+          } catch {
+            msg.textContent = "Serviço indisponível. Use os filtros.";
+          } finally {
+            for (const c of [month, metric, el("button")]) c.disabled = false;
+          }
+        };
+      }
+    } catch {
+      el("h2").textContent = "Não foi possível carregar a série.";
+    }
+  </script>
+</html>

@@ -7,7 +7,7 @@
   ><link rel="stylesheet" href="style.css" />
   <meta
     name="description"
-    content="Rafael Alves do Nascimento, software engineer in São Paulo. Backend systems, data pipelines and applied AI. Explore four projects and a live Brazilian inflation dashboard."
+    content="Rafael Alves do Nascimento, software engineer in São Paulo. Backend systems, data pipelines and applied AI. Explore five projects and a live Brazilian inflation dashboard."
   />
   <a class="skip" href="#work">Skip to projects</a>
   <header>
@@ -34,7 +34,7 @@
       ><button id="motion" hidden>Pause animation</button>
     </section>
     <section id="work">
-      <h2>Selected projects <sup>04</sup></h2>
+      <h2>Selected projects <sup>05</sup></h2>
       <article class="feature">
         <div>
           <small>01 / Data pipeline</small>
@@ -69,7 +69,33 @@
         >
       </article>
       <article>
-        <small>02 / Python · HTTP</small>
+        <small>02 / Data &amp; AI</small>
+        <div>
+          <h3>Plúvia</h3>
+          <p>
+            Which of four Brazilian capitals had the most rainy days? I built a
+            FastAPI assistant that turns questions into a choice of metric and
+            month. OpenRouter interprets the question. SQLite calculates the
+            ranking from 1,460 daily records.
+          </p>
+          <a href="./pluvia/" hreflang="pt-BR">Compare cities (PT-BR) ↗</a>
+          <details>
+            <summary>How the local chat handles invalid answers</summary>
+            <p>
+              The server rejects unknown metrics, extra fields and invalid
+              months. Only validated choices reach predefined queries. The
+              public demo uses the same rankings with manual filters.
+            </p>
+          </details>
+        </div>
+        <a
+          aria-label="Plúvia source on GitHub"
+          href="https://github.com/rafadagalera/pluvia"
+          >Source ↗</a
+        >
+      </article>
+      <article>
+        <small>03 / Python · HTTP</small>
         <div>
           <h3>Pombo</h3>
           <p>
@@ -93,7 +119,7 @@
         >
       </article>
       <article>
-        <small>03 / Python · SQLite</small>
+        <small>04 / Python · SQLite</small>
         <div>
           <h3>Carbono</h3>
           <p>
@@ -117,7 +143,7 @@ Order     Source    Target
         >
       </article>
       <article>
-        <small>04 / Python · LLMs</small>
+        <small>05 / Python · LLMs</small>
         <div>
           <h3>Contraprova</h3>
           <p>
@@ -153,8 +179,8 @@ Overall     50%       50%</pre>
             twice.
           </p>
           <p>
-            I also mentor developers and review code with a focus on
-            reliability and maintainability.
+            I also mentor developers and review code with a focus on reliability
+            and maintainability.
           </p>
           <small
             >Java · Spring Boot · Python · FastAPI · PostgreSQL · Azure</small

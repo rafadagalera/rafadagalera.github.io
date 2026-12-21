@@ -1,0 +1,983 @@
+{
+  "chuva": [
+    {
+      "title": "Chuva acumulada",
+      "unit": "mm",
+      "month": 0,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          1459.5
+        ],
+        [
+          "Curitiba",
+          1421.6
+        ],
+        [
+          "São Paulo",
+          1285.3
+        ],
+        [
+          "Rio de Janeiro",
+          624.3
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Chuva acumulada",
+      "unit": "mm",
+      "month": 1,
+      "year": 2025,
+      "ranking": [
+        [
+          "São Paulo",
+          307.9
+        ],
+        [
+          "Curitiba",
+          227.9
+        ],
+        [
+          "Recife",
+          110.2
+        ],
+        [
+          "Rio de Janeiro",
+          66.2
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Chuva acumulada",
+      "unit": "mm",
+      "month": 2,
+      "year": 2025,
+      "ranking": [
+        [
+          "Curitiba",
+          159.1
+        ],
+        [
+          "São Paulo",
+          123.9
+        ],
+        [
+          "Recife",
+          111.3
+        ],
+        [
+          "Rio de Janeiro",
+          4.7
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Chuva acumulada",
+      "unit": "mm",
+      "month": 3,
+      "year": 2025,
+      "ranking": [
+        [
+          "São Paulo",
+          115.5
+        ],
+        [
+          "Curitiba",
+          111.2
+        ],
+        [
+          "Recife",
+          103.2
+        ],
+        [
+          "Rio de Janeiro",
+          55.7
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Chuva acumulada",
+      "unit": "mm",
+      "month": 4,
+      "year": 2025,
+      "ranking": [
+        [
+          "São Paulo",
+          139.2
+        ],
+        [
+          "Rio de Janeiro",
+          122.4
+        ],
+        [
+          "Curitiba",
+          92.3
+        ],
+        [
+          "Recife",
+          63.3
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Chuva acumulada",
+      "unit": "mm",
+      "month": 5,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          272.7
+        ],
+        [
+          "Curitiba",
+          47.4
+        ],
+        [
+          "São Paulo",
+          24.5
+        ],
+        [
+          "Rio de Janeiro",
+          18.8
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Chuva acumulada",
+      "unit": "mm",
+      "month": 6,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          195.7
+        ],
+        [
+          "Curitiba",
+          129.0
+        ],
+        [
+          "São Paulo",
+          49.0
+        ],
+        [
+          "Rio de Janeiro",
+          18.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Chuva acumulada",
+      "unit": "mm",
+      "month": 7,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          153.6
+        ],
+        [
+          "Rio de Janeiro",
+          48.1
+        ],
+        [
+          "Curitiba",
+          31.0
+        ],
+        [
+          "São Paulo",
+          10.5
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Chuva acumulada",
+      "unit": "mm",
+      "month": 8,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          175.2
+        ],
+        [
+          "Curitiba",
+          42.7
+        ],
+        [
+          "São Paulo",
+          29.4
+        ],
+        [
+          "Rio de Janeiro",
+          22.7
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Chuva acumulada",
+      "unit": "mm",
+      "month": 9,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          106.6
+        ],
+        [
+          "Curitiba",
+          86.6
+        ],
+        [
+          "Rio de Janeiro",
+          33.4
+        ],
+        [
+          "São Paulo",
+          18.3
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Chuva acumulada",
+      "unit": "mm",
+      "month": 10,
+      "year": 2025,
+      "ranking": [
+        [
+          "Curitiba",
+          190.8
+        ],
+        [
+          "São Paulo",
+          150.8
+        ],
+        [
+          "Recife",
+          89.0
+        ],
+        [
+          "Rio de Janeiro",
+          83.1
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Chuva acumulada",
+      "unit": "mm",
+      "month": 11,
+      "year": 2025,
+      "ranking": [
+        [
+          "São Paulo",
+          154.2
+        ],
+        [
+          "Curitiba",
+          137.5
+        ],
+        [
+          "Rio de Janeiro",
+          75.4
+        ],
+        [
+          "Recife",
+          29.6
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Chuva acumulada",
+      "unit": "mm",
+      "month": 12,
+      "year": 2025,
+      "ranking": [
+        [
+          "Curitiba",
+          166.1
+        ],
+        [
+          "São Paulo",
+          162.1
+        ],
+        [
+          "Rio de Janeiro",
+          75.8
+        ],
+        [
+          "Recife",
+          49.1
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    }
+  ],
+  "calor": [
+    {
+      "title": "Maior temperatura",
+      "unit": "°C",
+      "month": 0,
+      "year": 2025,
+      "ranking": [
+        [
+          "Rio de Janeiro",
+          39.4
+        ],
+        [
+          "São Paulo",
+          35.9
+        ],
+        [
+          "Curitiba",
+          34.6
+        ],
+        [
+          "Recife",
+          31.9
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Maior temperatura",
+      "unit": "°C",
+      "month": 1,
+      "year": 2025,
+      "ranking": [
+        [
+          "Rio de Janeiro",
+          38.3
+        ],
+        [
+          "São Paulo",
+          33.9
+        ],
+        [
+          "Recife",
+          31.6
+        ],
+        [
+          "Curitiba",
+          29.9
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Maior temperatura",
+      "unit": "°C",
+      "month": 2,
+      "year": 2025,
+      "ranking": [
+        [
+          "Rio de Janeiro",
+          39.4
+        ],
+        [
+          "São Paulo",
+          33.9
+        ],
+        [
+          "Recife",
+          31.0
+        ],
+        [
+          "Curitiba",
+          30.6
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Maior temperatura",
+      "unit": "°C",
+      "month": 3,
+      "year": 2025,
+      "ranking": [
+        [
+          "São Paulo",
+          34.8
+        ],
+        [
+          "Rio de Janeiro",
+          33.0
+        ],
+        [
+          "Curitiba",
+          32.3
+        ],
+        [
+          "Recife",
+          31.8
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Maior temperatura",
+      "unit": "°C",
+      "month": 4,
+      "year": 2025,
+      "ranking": [
+        [
+          "Rio de Janeiro",
+          34.4
+        ],
+        [
+          "Recife",
+          31.9
+        ],
+        [
+          "São Paulo",
+          30.2
+        ],
+        [
+          "Curitiba",
+          27.9
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Maior temperatura",
+      "unit": "°C",
+      "month": 5,
+      "year": 2025,
+      "ranking": [
+        [
+          "Rio de Janeiro",
+          32.7
+        ],
+        [
+          "Recife",
+          31.1
+        ],
+        [
+          "São Paulo",
+          29.3
+        ],
+        [
+          "Curitiba",
+          26.3
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Maior temperatura",
+      "unit": "°C",
+      "month": 6,
+      "year": 2025,
+      "ranking": [
+        [
+          "Rio de Janeiro",
+          31.1
+        ],
+        [
+          "Recife",
+          28.8
+        ],
+        [
+          "São Paulo",
+          26.3
+        ],
+        [
+          "Curitiba",
+          23.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Maior temperatura",
+      "unit": "°C",
+      "month": 7,
+      "year": 2025,
+      "ranking": [
+        [
+          "Rio de Janeiro",
+          29.0
+        ],
+        [
+          "Recife",
+          28.5
+        ],
+        [
+          "São Paulo",
+          26.9
+        ],
+        [
+          "Curitiba",
+          24.5
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Maior temperatura",
+      "unit": "°C",
+      "month": 8,
+      "year": 2025,
+      "ranking": [
+        [
+          "São Paulo",
+          31.5
+        ],
+        [
+          "Rio de Janeiro",
+          31.1
+        ],
+        [
+          "Curitiba",
+          28.9
+        ],
+        [
+          "Recife",
+          27.9
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Maior temperatura",
+      "unit": "°C",
+      "month": 9,
+      "year": 2025,
+      "ranking": [
+        [
+          "Rio de Janeiro",
+          36.8
+        ],
+        [
+          "São Paulo",
+          33.4
+        ],
+        [
+          "Curitiba",
+          29.2
+        ],
+        [
+          "Recife",
+          28.4
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Maior temperatura",
+      "unit": "°C",
+      "month": 10,
+      "year": 2025,
+      "ranking": [
+        [
+          "São Paulo",
+          34.1
+        ],
+        [
+          "Rio de Janeiro",
+          33.8
+        ],
+        [
+          "Curitiba",
+          29.2
+        ],
+        [
+          "Recife",
+          29.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Maior temperatura",
+      "unit": "°C",
+      "month": 11,
+      "year": 2025,
+      "ranking": [
+        [
+          "São Paulo",
+          34.3
+        ],
+        [
+          "Rio de Janeiro",
+          34.0
+        ],
+        [
+          "Curitiba",
+          30.7
+        ],
+        [
+          "Recife",
+          30.5
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Maior temperatura",
+      "unit": "°C",
+      "month": 12,
+      "year": 2025,
+      "ranking": [
+        [
+          "São Paulo",
+          35.9
+        ],
+        [
+          "Rio de Janeiro",
+          35.3
+        ],
+        [
+          "Curitiba",
+          34.6
+        ],
+        [
+          "Recife",
+          30.9
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    }
+  ],
+  "dias": [
+    {
+      "title": "Dias com pelo menos 1 mm",
+      "unit": "dias",
+      "month": 0,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          277.0
+        ],
+        [
+          "Curitiba",
+          181.0
+        ],
+        [
+          "São Paulo",
+          162.0
+        ],
+        [
+          "Rio de Janeiro",
+          110.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Dias com pelo menos 1 mm",
+      "unit": "dias",
+      "month": 1,
+      "year": 2025,
+      "ranking": [
+        [
+          "Curitiba",
+          26.0
+        ],
+        [
+          "São Paulo",
+          26.0
+        ],
+        [
+          "Recife",
+          24.0
+        ],
+        [
+          "Rio de Janeiro",
+          13.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Dias com pelo menos 1 mm",
+      "unit": "dias",
+      "month": 2,
+      "year": 2025,
+      "ranking": [
+        [
+          "Curitiba",
+          22.0
+        ],
+        [
+          "Recife",
+          21.0
+        ],
+        [
+          "São Paulo",
+          21.0
+        ],
+        [
+          "Rio de Janeiro",
+          2.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Dias com pelo menos 1 mm",
+      "unit": "dias",
+      "month": 3,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          24.0
+        ],
+        [
+          "Curitiba",
+          17.0
+        ],
+        [
+          "São Paulo",
+          16.0
+        ],
+        [
+          "Rio de Janeiro",
+          8.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Dias com pelo menos 1 mm",
+      "unit": "dias",
+      "month": 4,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          19.0
+        ],
+        [
+          "São Paulo",
+          19.0
+        ],
+        [
+          "Curitiba",
+          17.0
+        ],
+        [
+          "Rio de Janeiro",
+          14.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Dias com pelo menos 1 mm",
+      "unit": "dias",
+      "month": 5,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          25.0
+        ],
+        [
+          "Curitiba",
+          6.0
+        ],
+        [
+          "Rio de Janeiro",
+          3.0
+        ],
+        [
+          "São Paulo",
+          3.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Dias com pelo menos 1 mm",
+      "unit": "dias",
+      "month": 6,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          29.0
+        ],
+        [
+          "Curitiba",
+          14.0
+        ],
+        [
+          "São Paulo",
+          12.0
+        ],
+        [
+          "Rio de Janeiro",
+          7.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Dias com pelo menos 1 mm",
+      "unit": "dias",
+      "month": 7,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          26.0
+        ],
+        [
+          "Rio de Janeiro",
+          7.0
+        ],
+        [
+          "Curitiba",
+          6.0
+        ],
+        [
+          "São Paulo",
+          3.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Dias com pelo menos 1 mm",
+      "unit": "dias",
+      "month": 8,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          29.0
+        ],
+        [
+          "Rio de Janeiro",
+          7.0
+        ],
+        [
+          "Curitiba",
+          5.0
+        ],
+        [
+          "São Paulo",
+          5.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Dias com pelo menos 1 mm",
+      "unit": "dias",
+      "month": 9,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          25.0
+        ],
+        [
+          "Curitiba",
+          12.0
+        ],
+        [
+          "Rio de Janeiro",
+          9.0
+        ],
+        [
+          "São Paulo",
+          4.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Dias com pelo menos 1 mm",
+      "unit": "dias",
+      "month": 10,
+      "year": 2025,
+      "ranking": [
+        [
+          "Recife",
+          25.0
+        ],
+        [
+          "Curitiba",
+          18.0
+        ],
+        [
+          "São Paulo",
+          17.0
+        ],
+        [
+          "Rio de Janeiro",
+          15.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Dias com pelo menos 1 mm",
+      "unit": "dias",
+      "month": 11,
+      "year": 2025,
+      "ranking": [
+        [
+          "Curitiba",
+          19.0
+        ],
+        [
+          "São Paulo",
+          16.0
+        ],
+        [
+          "Rio de Janeiro",
+          14.0
+        ],
+        [
+          "Recife",
+          11.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    },
+    {
+      "title": "Dias com pelo menos 1 mm",
+      "unit": "dias",
+      "month": 12,
+      "year": 2025,
+      "ranking": [
+        [
+          "São Paulo",
+          20.0
+        ],
+        [
+          "Curitiba",
+          19.0
+        ],
+        [
+          "Recife",
+          19.0
+        ],
+        [
+          "Rio de Janeiro",
+          11.0
+        ]
+      ],
+      "source": "https://archive-api.open-meteo.com/v1/archive"
+    }
+  ]
+}
